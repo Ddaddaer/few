@@ -371,6 +371,10 @@ app.put('/books/:isbn/copies/:copyNo/return', async (req, res) => {
   }
 });
 
-app.listen(3000, () => {
+app.listen(3000, (err) => {
+  if (err) {
+    console.error(err);
+    return;
+  }
   console.log('Listening on port 3000');
 });
